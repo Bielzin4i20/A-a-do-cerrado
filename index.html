@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açaí do Cerrado - O Melhor Açaí da Região</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Açaí do <span>Cerrado</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-carousel">
+            <div class="carousel-item active">
+                <img src="img/img_banner_1.png" alt="Açaí cremoso com granola e frutas frescas em tigela roxa">
+            </div>
+            <div class="carousel-item">
+                <img src="img/img_banner_2.png" alt="Combo de açaí com tapioca e suco tropical em fundo verde">
+            </div>
+            <div class="carousel-item">
+                <img src="img/img_banner_3.png" alt="Pessoas felizes degustando açaí em ambiente moderno">
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="typing-text"></h1>
+            <p>Experimente o verdadeiro sabor do Cerrado!</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/5561999531303" target="_blank" class="btn whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> Peça no WhatsApp
+                </a>
+                <a href="https://www.ifood.com.br/delivery/brasilia-df/acai-do-cerrado---cnb-09-taguatinga-norte/f4936807-9813-4fb2-aeca-e9615246d611" target="_blank" class="btn ifood-btn">
+                    <i class="fas fa-mobile-alt"></i> Peça no iFood
+                </a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>Nossa <span>História</span></h2>
+                <p>Há 12 anos no mercado, o Açaí do Cerrado nasceu da paixão por ingredientes naturais e do respeito pela cultura local. Nossa missão é oferecer produtos de qualidade que representam a riqueza do bioma cerrado.</p>
+                <p>Usamos apenas frutas frescas e ingredientes selecionados, sem conservantes ou aditivos artificiais. Cada tigela é preparada com carinho para garantir a autêntica experiência do açaí.</p>
+                <div class="about-features">
+                    <div class="feature">
+                        <i class="fas fa-leaf"></i>
+                        <h3>100% Natural</h3>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-heart"></i>
+                        <h3>Feito com Amor</h3>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-award"></i>
+                        <h3>Qualidade Garantida</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="img/img_600x800.png" alt="Equipe da Açaí do Cerrado preparando açaí fresco na loja">
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section id="cardapio" class="menu">
+        <div class="container">
+            <h2>Nosso <span>Cardápio</span></h2>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="tradicional">Açaís</button>
+                <button class="category-btn" data-category="combos">Inverno</button>
+                <button class="category-btn" data-category="adicionais">Adicionais</button>
+                <button class="category-btn" data-category="bebidas">Bebidas</button>
+            </div>
+            
+            <div class="menu-items">
+                <!-- Açaí Tradicional -->
+                <div class="menu-category" id="tradicional">
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://placehold.co/400x300" alt="Monte seu Açaí">
+                        </div>
+                        <div class="item-info">
+                            <h3>Monte seu Açaí</h3>
+                            <p>Monte seu açaí com até 3 acompanhamentos</p>
+                            <div class="item-price">R$ 29,90 - 500ml</div>
+                            <div class="item-buttons">
+                                <button class="btn-details" data-item="1">Detalhes</button>
+                                <button class="btn-order whatsapp" data-item="1"><i class="fab fa-whatsapp"></i></button>
+                                <button class="btn-order ifood" data-item="1"><i class="fas fa-mobile-alt"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://placehold.co/400x300" alt="Açaí especial com morango, leite condensado e paçoca">
+                        </div>
+                        <div class="item-info">
+                            <h3>Açaí Zero</h3>
+                            <p>Açaí zero açucares com 3 acompanhamentos</p>
+                            <div class="item-price">R$ 32,90 - 500ml</div>
+                            <div class="item-buttons">
+                                <button class="btn-details" data-item="2">Detalhes</button>
+                                <button class="btn-order whatsapp" data-item="2"><i class="fab fa-whatsapp"></i></button>
+                                <button class="btn-order ifood" data-item="2"><i class="fas fa-mobile-alt"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://placehold.co/400x300" alt="Monte seu Açaí">
+                        </div>
+                        <div class="item-info">
+                            <h3>Casadinho</h3>
+                            <p>Açaí com cupuaçu, leite condensado ou granola</p>
+                            <div class="item-price">R$ 31,90 - 500ml</div>
+                            <div class="item-buttons">
+                                <button class="btn-details" data-item="1">Detalhes</button>
+                                <button class="btn-order whatsapp" data-item="1" data-phone="5561999531303"><i class="fab fa-whatsapp"></i></button>
+                                <button class="btn-order ifood" data-item="1"><i class="fas fa-mobile-alt"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Combos (outras categorias seriam similares) -->
+                <div class="menu-category hidden" id="combos">
+                    <!-- Itens de combo -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Fale <span>Conosco</span></h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Seu E-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Seu Telefone">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Sua Mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Rua CNB 09, loja 01 - Taguatinga<br>Brasília - DF</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <p>(61) 9 9953-1303</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>acaidocerradodf@gmail.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f" target="_blank"></i></a>
+                        <a href="#"><i class="fab fa-instagram" target="_blank"></i></a>
+                        <a href="https://wa.me/5561999531303" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1760.0022017308818!2d-48.06200426750955!3d-15.82545199223488!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a32de310e7261%3A0xc70d766344232ecb!2zQcOnYcOtIGRvIENlcnJhZG8!5e0!3m2!1spt-BR!2sbr!4v1755556476492!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">Açaí do <span>Cerrado</span></a>
+                    <p>O verdadeiro sabor do Cerrado em cada tigela.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#cardapio">Cardápio</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>Rua CNB 09, loja 01 - Taguatinga - DF</p>
+                    <p><i class="fas fa-phone-alt"></i>(61) 9 9953-1303</p>
+                    <p><i class="fas fa-envelope"></i>acaidocerradodf@gmail.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Siga-nos</h3>
+                    <div class="social-icons">
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5561999531303" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <div class="order-buttons">
+                        <a href="https://wa.me/5511999999999" target="_blank" class="order-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <a href="https://www.ifood.com.br" target="_blank" class="order-btn ifood">
+                            <i class="fas fa-mobile-alt"></i> iFood
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Açaí do Cerrado. Todos os direitos reservados.</p>
+                <p>Desenvolvido por <a href="https://lean-taster.com" target="_blank">Gabriel Lucas <i class="fas fa-arrow-left"></i></a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/5561999531303" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="itemModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="https://placehold.co/500x400" alt="Açaí tradicional em tigela roxa com frutas" id="modalImg">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">Açaí Tradicional</h2>
+                    <p id="modalDescription">Açaí puro batido na hora, acompanhado de banana e granola.</p>
+                    <div class="modal-price" id="modalPrice">R$ 15,00</div>
+                    <div class="modal-ingredients">
+                        <h3>Ingredientes</h3>
+                        <ul id="modalIngredients">
+                            <li>Açaí 100% natural</li>
+                            <li>Banana</li>
+                            <li>Granola caseira</li>
+                        </ul>
+                    </div>
+                    <div class="modal-buttons">
+                        <button class="btn-order whatsapp">
+                            <i class="fab fa-whatsapp"></i> Pedir pelo WhatsApp
+                        </button>
+                        <button class="btn-order ifood">
+                            <i class="fas fa-mobile-alt"></i> Pedir pelo iFood
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
